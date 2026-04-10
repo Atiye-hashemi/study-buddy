@@ -1,0 +1,22 @@
+# --- Python & Environment ---
+venv/
+venv310/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+
+# --- API Keys & Secrets ---
+.env
+
+# --- OS & IDE Specific ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Streamlit & Local Data ---
+.streamlit/
